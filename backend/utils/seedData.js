@@ -23,15 +23,14 @@ const hashPassword = async (pass) => {
 };
 
 const runSeeder = async () => {
-  console.log('🌱 Starting Database Seeding...');
+  console.log('🌱 Starting Database Seeding with Hex IDs...');
 
-  // 1. Prepare Seed Data
   const defaultPasswordHash = await hashPassword('password123');
 
   // Users
   const users = [
     {
-      _id: 'u-admin-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4567',
       name: 'Dr. Arthur Pendragon',
       email: 'admin@medicare.com',
       password: defaultPasswordHash,
@@ -42,7 +41,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4568',
       name: 'Bruce Wayne',
       email: 'patient@medicare.com',
       password: defaultPasswordHash,
@@ -53,7 +52,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-patient-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4569',
       name: 'Diana Prince',
       email: 'diana@medicare.com',
       password: defaultPasswordHash,
@@ -64,7 +63,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-doc-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4570',
       name: 'Dr. Stephen Strange',
       email: 'doctor.neuro@medicare.com',
       password: defaultPasswordHash,
@@ -75,7 +74,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-doc-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4571',
       name: 'Dr. Gregory House',
       email: 'doctor.cardio@medicare.com',
       password: defaultPasswordHash,
@@ -86,7 +85,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-doc-3',
+      _id: '60d5ec4b8f1b2c3a4f8b4572',
       name: 'Dr. Elizabeth Blackwell',
       email: 'blackwell@medicare.com',
       password: defaultPasswordHash,
@@ -97,7 +96,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-receptionist-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4573',
       name: 'Pam Beesly',
       email: 'receptionist@medicare.com',
       password: defaultPasswordHash,
@@ -108,7 +107,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-nurse-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4574',
       name: 'Florence Nightingale',
       email: 'nurse@medicare.com',
       password: defaultPasswordHash,
@@ -119,7 +118,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-pharmacist-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4575',
       name: 'Walter White',
       email: 'pharmacist@medicare.com',
       password: defaultPasswordHash,
@@ -130,7 +129,7 @@ const runSeeder = async () => {
       is2faEnabled: false,
     },
     {
-      _id: 'u-labtech-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4576',
       name: 'Barry Allen',
       email: 'labtech@medicare.com',
       password: defaultPasswordHash,
@@ -145,8 +144,8 @@ const runSeeder = async () => {
   // Patients
   const patients = [
     {
-      _id: 'p-1',
-      userId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4580',
+      userId: '60d5ec4b8f1b2c3a4f8b4568',
       dateOfBirth: '1985-04-17',
       gender: 'Male',
       bloodGroup: 'O+',
@@ -159,8 +158,8 @@ const runSeeder = async () => {
       }
     },
     {
-      _id: 'p-2',
-      userId: 'u-patient-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4581',
+      userId: '60d5ec4b8f1b2c3a4f8b4569',
       dateOfBirth: '1992-08-25',
       gender: 'Female',
       bloodGroup: 'AB+',
@@ -177,8 +176,8 @@ const runSeeder = async () => {
   // Doctors
   const doctors = [
     {
-      _id: 'd-1',
-      userId: 'u-doc-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4590',
+      userId: '60d5ec4b8f1b2c3a4f8b4570',
       specialty: 'Neurosurgeon Specialist',
       qualification: 'MD, PhD in Neurology (Harvard)',
       experience: 12,
@@ -189,8 +188,8 @@ const runSeeder = async () => {
       availability: ['09:00 AM - 11:00 AM', '11:00 AM - 01:00 PM', '03:00 PM - 05:00 PM']
     },
     {
-      _id: 'd-2',
-      userId: 'u-doc-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4591',
+      userId: '60d5ec4b8f1b2c3a4f8b4571',
       specialty: 'Cardiologist consultant',
       qualification: 'MD in Cardiology (Johns Hopkins)',
       experience: 15,
@@ -201,8 +200,8 @@ const runSeeder = async () => {
       availability: ['10:00 AM - 12:00 PM', '02:00 PM - 04:00 PM', '04:00 PM - 06:00 PM']
     },
     {
-      _id: 'd-3',
-      userId: 'u-doc-3',
+      _id: '60d5ec4b8f1b2c3a4f8b4592',
+      userId: '60d5ec4b8f1b2c3a4f8b4572',
       specialty: 'Pediatric Specialist',
       qualification: 'MBBS, MD in Pediatrics (Oxford)',
       experience: 8,
@@ -216,31 +215,31 @@ const runSeeder = async () => {
 
   // Beds
   const beds = [
-    { _id: 'b-1', bedNumber: 'ICU-101', type: 'ICU', status: 'available', ward: 'ICU Ward A', allocatedPatientId: null, allocatedPatientName: '' },
-    { _id: 'b-2', bedNumber: 'ICU-102', type: 'ICU', status: 'occupied', ward: 'ICU Ward A', allocatedPatientId: 'u-patient-2', allocatedPatientName: 'Diana Prince' },
-    { _id: 'b-3', bedNumber: 'GEN-201', type: 'General', status: 'available', ward: 'General Ward B', allocatedPatientId: null, allocatedPatientName: '' },
-    { _id: 'b-4', bedNumber: 'GEN-202', type: 'General', status: 'available', ward: 'General Ward B', allocatedPatientId: null, allocatedPatientName: '' },
-    { _id: 'b-5', bedNumber: 'PVT-301', type: 'Private', status: 'available', ward: 'Deluxe Suite Wing C', allocatedPatientId: null, allocatedPatientName: '' },
-    { _id: 'b-6', bedNumber: 'PVT-302', type: 'Private', status: 'occupied', ward: 'Deluxe Suite Wing C', allocatedPatientId: 'u-patient-1', allocatedPatientName: 'Bruce Wayne' },
-    { _id: 'b-7', bedNumber: 'EMR-401', type: 'Emergency', status: 'available', ward: 'Trauma Unit', allocatedPatientId: null, allocatedPatientName: '' }
+    { _id: '60d5ec4b8f1b2c3a4f8b4600', bedNumber: 'ICU-101', type: 'ICU', status: 'available', ward: 'ICU Ward A', allocatedPatientId: null, allocatedPatientName: '' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4601', bedNumber: 'ICU-102', type: 'ICU', status: 'occupied', ward: 'ICU Ward A', allocatedPatientId: '60d5ec4b8f1b2c3a4f8b4569', allocatedPatientName: 'Diana Prince' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4602', bedNumber: 'GEN-201', type: 'General', status: 'available', ward: 'General Ward B', allocatedPatientId: null, allocatedPatientName: '' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4603', bedNumber: 'GEN-202', type: 'General', status: 'available', ward: 'General Ward B', allocatedPatientId: null, allocatedPatientName: '' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4604', bedNumber: 'PVT-301', type: 'Private', status: 'available', ward: 'Deluxe Suite Wing C', allocatedPatientId: null, allocatedPatientName: '' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4605', bedNumber: 'PVT-302', type: 'Private', status: 'occupied', ward: 'Deluxe Suite Wing C', allocatedPatientId: '60d5ec4b8f1b2c3a4f8b4568', allocatedPatientName: 'Bruce Wayne' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4606', bedNumber: 'EMR-401', type: 'Emergency', status: 'available', ward: 'Trauma Unit', allocatedPatientId: null, allocatedPatientName: '' }
   ];
 
   // Medicines
   const medicines = [
-    { _id: 'm-1', name: 'Amoxicillin 500mg', genericName: 'Amoxicillin', category: 'Antibiotics', stock: 120, unitPrice: 15, supplier: 'AstraZeneca', expiryDate: '2027-12-30', shelfLocation: 'A-3' },
-    { _id: 'm-2', name: 'Atorvastatin 20mg', genericName: 'Atorvastatin', category: 'Cardiovascular', stock: 8, unitPrice: 24, supplier: 'Pfizer', expiryDate: '2026-10-15', shelfLocation: 'C-2' }, // Expiring soon, low stock
-    { _id: 'm-3', name: 'Ibuprofen 400mg', genericName: 'Ibuprofen', category: 'Analgesics', stock: 250, unitPrice: 8, supplier: 'GSK Pharma', expiryDate: '2028-04-22', shelfLocation: 'B-1' },
-    { _id: 'm-4', name: 'Metformin 850mg', genericName: 'Metformin Hydrochloride', category: 'Antidiabetic', stock: 5, unitPrice: 12, supplier: 'Merck Group', expiryDate: '2027-01-20', shelfLocation: 'D-4' }, // Low stock
-    { _id: 'm-5', name: 'Cetirizine 10mg', genericName: 'Cetirizine', category: 'Antihistamines', stock: 300, unitPrice: 5, supplier: 'Bayer', expiryDate: '2028-09-18', shelfLocation: 'E-1' }
+    { _id: '60d5ec4b8f1b2c3a4f8b4610', name: 'Amoxicillin 500mg', genericName: 'Amoxicillin', category: 'Antibiotics', stock: 120, unitPrice: 15, supplier: 'AstraZeneca', expiryDate: '2027-12-30', shelfLocation: 'A-3' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4611', name: 'Atorvastatin 20mg', genericName: 'Atorvastatin', category: 'Cardiovascular', stock: 8, unitPrice: 24, supplier: 'Pfizer', expiryDate: '2026-10-15', shelfLocation: 'C-2' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4612', name: 'Ibuprofen 400mg', genericName: 'Ibuprofen', category: 'Analgesics', stock: 250, unitPrice: 8, supplier: 'GSK Pharma', expiryDate: '2028-04-22', shelfLocation: 'B-1' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4613', name: 'Metformin 850mg', genericName: 'Metformin Hydrochloride', category: 'Antidiabetic', stock: 5, unitPrice: 12, supplier: 'Merck Group', expiryDate: '2027-01-20', shelfLocation: 'D-4' },
+    { _id: '60d5ec4b8f1b2c3a4f8b4614', name: 'Cetirizine 10mg', genericName: 'Cetirizine', category: 'Antihistamines', stock: 300, unitPrice: 5, supplier: 'Bayer', expiryDate: '2028-09-18', shelfLocation: 'E-1' }
   ];
 
   // Appointments
   const appointments = [
     {
-      _id: 'a-1',
-      patientId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4620',
+      patientId: '60d5ec4b8f1b2c3a4f8b4568',
       patientName: 'Bruce Wayne',
-      doctorId: 'u-doc-2',
+      doctorId: '60d5ec4b8f1b2c3a4f8b4571',
       doctorName: 'Dr. Gregory House',
       department: 'Cardiology',
       date: '2026-06-15',
@@ -251,10 +250,10 @@ const runSeeder = async () => {
       roomId: ''
     },
     {
-      _id: 'a-2',
-      patientId: 'u-patient-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4621',
+      patientId: '60d5ec4b8f1b2c3a4f8b4569',
       patientName: 'Diana Prince',
-      doctorId: 'u-doc-1',
+      doctorId: '60d5ec4b8f1b2c3a4f8b4570',
       doctorName: 'Dr. Stephen Strange',
       department: 'Neurology',
       date: '2026-06-18',
@@ -269,9 +268,9 @@ const runSeeder = async () => {
   // Bills
   const bills = [
     {
-      _id: 'b-bill-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4630',
       invoiceNumber: 'INV-2026-8941',
-      patientId: 'u-patient-1',
+      patientId: '60d5ec4b8f1b2c3a4f8b4568',
       patientName: 'Bruce Wayne',
       items: [
         { description: 'Cardiology Specialist consultation fee', quantity: 1, unitPrice: 1500, total: 1500 },
@@ -286,9 +285,9 @@ const runSeeder = async () => {
       transactionId: 'TXN-9021481A'
     },
     {
-      _id: 'b-bill-2',
+      _id: '60d5ec4b8f1b2c3a4f8b4631',
       invoiceNumber: 'INV-2026-3024',
-      patientId: 'u-patient-2',
+      patientId: '60d5ec4b8f1b2c3a4f8b4569',
       patientName: 'Diana Prince',
       items: [
         { description: 'Neurology consult fee', quantity: 1, unitPrice: 1200, total: 1200 }
@@ -306,11 +305,11 @@ const runSeeder = async () => {
   // Prescriptions
   const prescriptions = [
     {
-      _id: 'pr-1',
-      appointmentId: 'a-1',
-      patientId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4640',
+      appointmentId: '60d5ec4b8f1b2c3a4f8b4620',
+      patientId: '60d5ec4b8f1b2c3a4f8b4568',
       patientName: 'Bruce Wayne',
-      doctorId: 'u-doc-2',
+      doctorId: '60d5ec4b8f1b2c3a4f8b4571',
       doctorName: 'Dr. Gregory House',
       diagnosis: 'Mild cardiovascular strain. Low LDL levels advised.',
       notes: 'Restrict intense heavy weight training for 2 weeks.',
@@ -323,10 +322,10 @@ const runSeeder = async () => {
   // Medical Records
   const medicalrecords = [
     {
-      _id: 'mr-1',
-      patientId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4650',
+      patientId: '60d5ec4b8f1b2c3a4f8b4568',
       patientName: 'Bruce Wayne',
-      doctorId: 'u-doc-2',
+      doctorId: '60d5ec4b8f1b2c3a4f8b4571',
       doctorName: 'Dr. Gregory House',
       recordType: 'Consultation',
       description: 'Patient complains of physical exhaustion. Checked ECG panel, shows minor sinus bradycardia.',
@@ -342,8 +341,8 @@ const runSeeder = async () => {
   // Lab Reports
   const labreports = [
     {
-      _id: 'lr-1',
-      patientId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4660',
+      patientId: '60d5ec4b8f1b2c3a4f8b4568',
       patientName: 'Bruce Wayne',
       testName: 'Complete Lipid Panel',
       sampleStatus: 'Completed',
@@ -353,7 +352,7 @@ const runSeeder = async () => {
         { parameter: 'HDL Cholesterol', value: '55 mg/dL', referenceRange: '> 40 mg/dL' },
         { parameter: 'LDL Cholesterol', value: '135 mg/dL', referenceRange: '< 100 mg/dL' }
       ],
-      technicianId: 'u-labtech-1',
+      technicianId: '60d5ec4b8f1b2c3a4f8b4576',
       technicianName: 'Barry Allen',
       status: 'completed'
     }
@@ -362,16 +361,16 @@ const runSeeder = async () => {
   // Notifications
   const notifications = [
     {
-      _id: 'n-1',
-      userId: 'u-admin-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4670',
+      userId: '60d5ec4b8f1b2c3a4f8b4567',
       title: 'Incoming Trauma Alert',
       message: 'Ambulance is dispatching a severe burn patient to emergency ward. ETA 10 mins.',
       read: false,
       type: 'emergency'
     },
     {
-      _id: 'n-2',
-      userId: 'u-patient-1',
+      _id: '60d5ec4b8f1b2c3a4f8b4671',
+      userId: '60d5ec4b8f1b2c3a4f8b4568',
       title: 'Appointment Confirmed',
       message: 'Your checkup appointment with Dr. Gregory House is confirmed for June 15th.',
       read: false,
@@ -379,7 +378,7 @@ const runSeeder = async () => {
     }
   ];
 
-  // 2. Dump directly to JSON files (Guarantees local database fallback operates successfully immediately)
+  // 2. Dump directly to JSON files
   fs.writeFileSync(path.join(DATA_DIR, 'users.json'), JSON.stringify(users, null, 2));
   fs.writeFileSync(path.join(DATA_DIR, 'patients.json'), JSON.stringify(patients, null, 2));
   fs.writeFileSync(path.join(DATA_DIR, 'doctors.json'), JSON.stringify(doctors, null, 2));
@@ -391,7 +390,7 @@ const runSeeder = async () => {
   fs.writeFileSync(path.join(DATA_DIR, 'medicalrecords.json'), JSON.stringify(medicalrecords, null, 2));
   fs.writeFileSync(path.join(DATA_DIR, 'labreports.json'), JSON.stringify(labreports, null, 2));
   fs.writeFileSync(path.join(DATA_DIR, 'notifications.json'), JSON.stringify(notifications, null, 2));
-  console.log('💾 Successfully wrote mock data to local JSON DB fallback stores.');
+  console.log('💾 Successfully wrote BSON-compliant mock data to local JSON DB.');
 
   // 3. Try to save to actual MongoDB Atlas if MONGO_URI is set
   const mongoURI = process.env.MONGO_URI;
@@ -404,7 +403,7 @@ const runSeeder = async () => {
       await mongoose.connection.db.dropDatabase();
       console.log('🗑️ Cleaned active database.');
 
-      // Import models dynamically to prevent loading errors in proxy
+      // Import models dynamically
       const UserModel = (await import('../models/User.js')).default;
       const PatientModel = (await import('../models/Patient.js')).default;
       const DoctorModel = (await import('../models/Doctor.js')).default;
@@ -430,11 +429,10 @@ const runSeeder = async () => {
       await LabReportModel.insertMany(labreports);
       await NotificationModel.insertMany(notifications);
 
-      console.log('✅ Real MongoDB Atlas populated successfully!');
+      console.log('✅ Real MongoDB Atlas populated successfully with hex IDs!');
       await mongoose.disconnect();
     } catch (err) {
       console.log('⚠️ Failed seeding MongoDB Atlas directly:', err.message);
-      console.log('💡 That is OK, local files will be loaded during server launch.');
     }
   }
 
